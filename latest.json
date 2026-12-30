@@ -1,0 +1,11 @@
+{
+  "version": "0.6.2",
+  "notes": "The grainy glass now sits on the background. Cards are solid again.",
+  "pub_date": "2026-12-30T00:29:38Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.6.2/Ares_0.6.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsam56NjY5SDlSZG1HT2FNa3FsQWcwWUh0ZERGQTNrclVRSTZEd0h6RDN5WkdIcGEwUlJzRlRxcFByRURNUERMdjAyQytUZTQ3aXBkd3hoRnd0bGFORHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkwNTc4CWZpbGU6QXJlc18wLjYuMl94NjQtc2V0dXAuZXhlCmdYVVlTL2tjZHFQb0FaczhiS3E2OEM2MEVTVlorVFVzdlJOQ3FPdGdPNXljTEJHbS9SckcrRWhrUUJQdzZ1UUNGcmc4NHJMaW9LMExpdnd2Mk1PR0JnPT0K"
+    }
+  }
+}
