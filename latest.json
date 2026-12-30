@@ -1,0 +1,11 @@
+{
+  "version": "0.11.0",
+  "notes": "New home page with your mission and goal. Movement errors now come from Valorant's own Shooting Error graph. Fight zoom shows where your bullets went. Fixed: mouse path, round clicks, false fights. Smaller download, lighter analysis.",
+  "pub_date": "2026-12-30T22:35:41Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.11.0/Ares_0.11.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsam9yQUVJUWFnQjJ0bnNKeVlmcWk0WXRPYk80cEdOeGE1UVo0VkxmQTJRcTU3SE91UGM0bUk3aUJnRVd2UHVXMEQ1alA3eTcrUmkzcXNxN1RqK1JhbFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMTQxCWZpbGU6QXJlc18wLjExLjBfeDY0LXNldHVwLmV4ZQpnL0hzVC9kYUd4MTMydTVJNVVjditNaGVnQW0zOFdSN2RWOWtFc2VKWDhBSm9nNXdzMU16MkVJMFRKNW9xVzBhVmxSd2t0eEIyemJ3dXZvdzUrNUtDUT09Cg=="
+    }
+  }
+}
