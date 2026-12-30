@@ -1,0 +1,11 @@
+{
+  "version": "0.8.0",
+  "notes": "Your VOD now has a map: you, your team, your kills and deaths. New per round: positioning, trades and util. Fix: shots of the mate you spectate no longer count as yours, so old VODs get checked once more.",
+  "pub_date": "2026-12-30T02:35:26Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.8.0/Ares_0.8.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsamtiWTJ3U1ozZGlyaFF4elFqd1FXc29iUENUVG9IOFRTZGRYRVkya09OOURlbjYxcHo2WmVnT1Qvdk1hRVViTEdhWTUvYW4xc0NYd1JocS93MGp3cFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk4MTI2CWZpbGU6QXJlc18wLjguMF94NjQtc2V0dXAuZXhlClJNME1ZQnJLQitQTFFPNmtwQ25HTmhJd1RPM1NDbUF6aWFNWk1BRDJiOGtNamZHbVBFclhDV1NVZG1Jc056NzJhOCt5R2QreEVaV3BLMU1Pa21oY0NBPT0K"
+    }
+  }
+}
