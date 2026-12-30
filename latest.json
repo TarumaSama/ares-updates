@@ -1,0 +1,11 @@
+{
+  "version": "0.8.6",
+  "notes": "The window closes while a match is recorded, that saves about 300 MB of RAM. It comes back when you close Valorant. You can turn this off in Setup.",
+  "pub_date": "2026-12-30T13:26:43Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.8.6/Ares_0.8.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsam0rN2NlMUM3QUJOVjFMNDlNNXpLOFVIN1FEdldqK0RqcE91V0U3RHh4VU5yL1JlRGQrVFdWYkxpWHlVdDNkdnRzMGZrZ3dOcEdsMjFSWlE2MUl1OEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM3MjAzCWZpbGU6QXJlc18wLjguNl94NjQtc2V0dXAuZXhlCnhDS1g1Nytkd0VHVy8xQ3FCK1dOV3FnMVRGZDFuRi9vSHBrY1pCRi8wTXdndjFUR1FacXNRQ3lQRmpvWkhuMmdLVjJCS2w0bkNJUURQekU0U2FFSkJ3PT0K"
+    }
+  }
+}
