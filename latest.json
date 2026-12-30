@@ -1,0 +1,11 @@
+{
+  "version": "0.7.0",
+  "notes": "Ares is now Ares Drills. Every round with enough data gets a grade and a fix. New warm-up, plus a KovaaK's playlist after 4 games.",
+  "pub_date": "2026-12-30T01:16:07Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.7.0/Ares_0.7.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsam02RXZoR2UrdlFrbjB2bU1MQTkvb0RuMkZ6dGJVTnVIclM4aW9YbU5vZHZ1Z0FIK0JnNm9SbzU2QTg2czhSMGZ1Y1hrR0kyVFNwZXkxM0JUSjRaendZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkzMzY3CWZpbGU6QXJlc18wLjcuMF94NjQtc2V0dXAuZXhlCklJU2JzL3FhTFArNG1KU0JHb1p1MDhJbVE4ME42WlZySTdsZFh1RE40Q1grRWhJUjBMS0dLL3h1MDRmWWp3dS91R2ZLaTA1amhLVytzUnc0Wnd6eENnPT0K"
+    }
+  }
+}
