@@ -1,0 +1,11 @@
+{
+  "version": "0.8.2",
+  "notes": "The Head level tab is gone. Your VODs still show if your crosshair was at head level.",
+  "pub_date": "2026-12-30T08:27:19Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.8.2/Ares_0.8.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsam96Z0FtU2t5Misxa3p6L3JXdXdocjZ6WkVKYXlVM3FrOS92cEpRaVdUREhyL0NkbUJNcHo2Z1pvVlF6R1BnT2o0U3h5N1VUcU5icU9ZYnordWtHRlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE5MjM5CWZpbGU6QXJlc18wLjguMl94NjQtc2V0dXAuZXhlCjF3NFg5aUI5WmdaM0pPK21zL1VQbGNEWmpJNjFlNzJKYTYxb2VSVzhQMFBjVEpCNTN2em9reXZjSlFQLzNFY3lHUldmN1F3SW4wRGVpbWxQdkpvL0JnPT0K"
+    }
+  }
+}
