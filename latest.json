@@ -1,0 +1,11 @@
+{
+  "version": "0.9.0",
+  "notes": "New overlays on your VOD: switch on Mouse path, Head level and Movement errors under the video. Older VODs get checked once more for this.",
+  "pub_date": "2026-12-30T20:27:12Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.9.0/Ares_0.9.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsamhDZ1NFeFVMUlNhYUlGZXhUa3FjZkg1UXdRQ2NyL2JOM2k3SEVxZFljY2ZPSzAvbWtzdDVRMmpkMVp3Z3YvRE9ROGZwRytDRjlhZUFqUkMvUDNtUHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYyNDMyCWZpbGU6QXJlc18wLjkuMF94NjQtc2V0dXAuZXhlCi85MEV1SnVtbW1IbnNtM0l4emFxcmsybDJTbm5VS2RodHNYQWtSWHU1VlZzUVBtZWdhaDJUT2o2T2lQaGM0NUQreUtLWEM3ZHNuRjlOZ3VwQkNkUkN3PT0K"
+    }
+  }
+}
