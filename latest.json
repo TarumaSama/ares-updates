@@ -1,0 +1,11 @@
+{
+  "version": "0.12.1",
+  "notes": "Head level lines are now perfectly straight: one clean line per wall. A new line only starts where stairs or ramps begin.",
+  "pub_date": "2026-12-31T06:34:43Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.12.1/Ares_0.12.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsanY3bk96L05lUURkSVlucm1pb3NpMisxSkNjTHI0STIxREdoNFB5ZXRZSCtTY0hwYjhvZDJCVFhQU1c4ZGtkc2xlTmRkY0hPTU5lcHBUN2QyZUtRSHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4ODgzCWZpbGU6QXJlc18wLjEyLjFfeDY0LXNldHVwLmV4ZQo1TTVIV1VycC95QXR4bXA5dmZ1Yk83S3BXRDFTNC9PRnEzV1c4Z1RDS0M0OWx5RjRUMlA0UHgrYVZqTU9JcnR2dFlpbkpzbStzaERrbHEvRUZRY3REUT09Cg=="
+    }
+  }
+}
