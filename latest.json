@@ -1,0 +1,11 @@
+{
+  "version": "0.12.0",
+  "notes": "Head level is now learned per map. In every fight Ares draws it on the walls, with stairs, ramps and distance. Learned so far: Ascent, Breeze, Fracture, Haven, Lotus, Pearl and Split. Your old VODs get checked once more for it.",
+  "pub_date": "2026-12-31T00:55:07Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TarumaSama/ares-updates/releases/download/v0.12.0/Ares_0.12.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdm1HVmd0WGFsamtldUw5U0RUNHhFNUFkcjVheVdCcWIrMDdvTnBTMFBOQUFlVzZjVWVobTdHSEFaMXViYkJic2ZrLzhLZklQOGl0YjhlZ2NEQzdLYzM5dzl5SFdjeFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc4NTA3CWZpbGU6QXJlc18wLjEyLjBfeDY0LXNldHVwLmV4ZQprYTdwRkZudHljNG1zVWZCenp4MTFCSlVsNEJpQzlDRm9CeXdqcjZoOWdOalEvamFSclE4MjlYMERDZFNRcmQvbk40RllwcXB3NC9wRklid1graDdBUT09Cg=="
+    }
+  }
+}
